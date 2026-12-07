@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Hourly Rate Calculator: What Should I Charge?</title>
+<meta name="description" content="Calculate the freelance hourly rate you need from your target take-home pay, business expenses, taxes, time off and billable hours.">
+<link rel="canonical" href="https://nagooyen0.github.io/freelance-numbers/freelance-hourly-rate-calculator.html">
+<meta property="og:title" content="Freelance Hourly Rate Calculator: What Should I Charge?">
+<meta property="og:description" content="Calculate the freelance hourly rate you need from your target take-home pay, business expenses, taxes, time off and billable hours.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nagooyen0.github.io/freelance-numbers/freelance-hourly-rate-calculator.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>$</text></svg>">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Freelance <span>Numbers</span></a>
+  <nav class="site"><a href="freelance-hourly-rate-calculator.html">Rate</a><a href="project-quote-calculator.html">Quote</a><a href="self-employed-quarterly-tax-calculator.html">Taxes</a><a href="freelance-rate-converter.html">Converter</a><a href="invoice-late-fee-calculator.html">Late fees</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Freelance hourly rate calculator</h1>
+<p class="lede">Enter what you want to take home. It works out the hourly rate you need after taxes, expenses and unbillable time.</p>
+<div class="card"><form class="calc" data-calc="rate">
+<div><label for="income">Target take-home pay / year <small>after tax, $</small></label><input id="income" name="income" type="number" value="60000" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="expenses">Business expenses / year <small>software, gear, insurance, $</small></label><input id="expenses" name="expenses" type="number" value="6000" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="tax">Total tax rate <small>%, all taxes combined</small></label><input id="tax" name="tax" type="number" value="28" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="weeksOff">Weeks off / year <small>vacation, holidays, sick</small></label><input id="weeksOff" name="weeksOff" type="number" value="6" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="hours">Hours worked / week</label><input id="hours" name="hours" type="number" value="40" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="billable">Billable share of hours <small>%, the rest is admin and sales</small></label><input id="billable" name="billable" type="number" value="65" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="profit">Profit margin <small>%, savings buffer</small></label><input id="profit" name="profit" type="number" value="10" step="any" min="0" inputmode="decimal" ></div>
+</form>
+<div class="results" aria-live="polite"><div class="big-label">Minimum hourly rate</div><div class="big" id="r-hourly">-</div><dl><dt>Day rate</dt><dd id="r-day">-</dd><dt>Revenue needed / year</dt><dd id="r-revenue">-</dd><dt>Revenue needed / month</dt><dd id="r-month">-</dd><dt>Pre-tax income</dt><dd id="r-pretax">-</dd><dt>Taxes</dt><dd id="r-taxes">-</dd><dt>Billable hours / year</dt><dd id="r-hours">-</dd></dl></div>
+</div>
+
+<h2>How the rate is calculated</h2>
+<p>Most new freelancers take their old salary, divide it by 2,080 work hours, and end up underpaid. This calculator corrects for three things a salary hid from you:</p>
+<ol>
+<li><strong>Taxes.</strong> Nobody withholds them for you, and the self-employed pay both halves of Social Security and Medicare. Your take-home target is grossed up by your tax rate.</li>
+<li><strong>Expenses.</strong> Software, equipment, health insurance and accounting are now your bills.</li>
+<li><strong>Unbillable time.</strong> Invoicing, sales calls, email and learning don't get billed. Most freelancers bill 50–70% of the hours they work.</li>
+</ol>
+<p>The formula is: <em>(take-home ÷ (1 − tax rate) + expenses) × (1 + margin) ÷ billable hours per year</em>.</p>
+
+<h2>Frequently asked questions</h2><details><summary>What is a good hourly rate for a beginner freelancer?</summary><p>Start from your costs, not from what others charge. Use this calculator to find your minimum rate, then check it against what your market pays. If the market rate is below your minimum, pick a different niche or offer more value; don't price below what it costs you to stay in business.</p></details><details><summary>What tax rate should I use?</summary><p>Many US freelancers set aside 25–35% of net profit to cover self-employment tax, federal income tax and state tax. Use our <a href='self-employed-quarterly-tax-calculator.html'>quarterly tax calculator</a> for a closer estimate.</p></details><details><summary>Should I charge hourly or per project?</summary><p>Charge per project once you can estimate the work reliably. You then keep the gain when you work faster. Use your hourly rate as a floor, then price the project with the <a href='project-quote-calculator.html'>project quote calculator</a>.</p></details><details><summary>How many billable hours can a freelancer realistically work?</summary><p>Usually 1,000–1,400 a year, compared with about 2,080 for a full-time employee. The difference goes to admin, finding clients and time off.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good hourly rate for a beginner freelancer?", "acceptedAnswer": {"@type": "Answer", "text": "Start from your costs, not from what others charge. Use this calculator to find your minimum rate, then check it against what your market pays. If the market rate is below your minimum, pick a different niche or offer more value; don't price below what it costs you to stay in business."}}, {"@type": "Question", "name": "What tax rate should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Many US freelancers set aside 25\u201335% of net profit to cover self-employment tax, federal income tax and state tax. Use our <a href='self-employed-quarterly-tax-calculator.html'>quarterly tax calculator</a> for a closer estimate."}}, {"@type": "Question", "name": "Should I charge hourly or per project?", "acceptedAnswer": {"@type": "Answer", "text": "Charge per project once you can estimate the work reliably. You then keep the gain when you work faster. Use your hourly rate as a floor, then price the project with the <a href='project-quote-calculator.html'>project quote calculator</a>."}}, {"@type": "Question", "name": "How many billable hours can a freelancer realistically work?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 1,000\u20131,400 a year, compared with about 2,080 for a full-time employee. The difference goes to admin, finding clients and time off."}}]}</script>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">All calculators</a><a href="about.html">About</a><a href="privacy.html">Privacy</a>
+  <p>&copy; 2026 Freelance Numbers. These calculators give estimates for planning, not tax, legal or financial advice.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

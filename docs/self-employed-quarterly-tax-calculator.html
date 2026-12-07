@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Employed Quarterly Tax Calculator (US): How Much to Set Aside</title>
+<meta name="description" content="Estimate US self-employment tax, income tax and your quarterly estimated tax payment as a freelancer or 1099 contractor.">
+<link rel="canonical" href="https://nagooyen0.github.io/freelance-numbers/self-employed-quarterly-tax-calculator.html">
+<meta property="og:title" content="Self-Employed Quarterly Tax Calculator (US): How Much to Set Aside">
+<meta property="og:description" content="Estimate US self-employment tax, income tax and your quarterly estimated tax payment as a freelancer or 1099 contractor.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nagooyen0.github.io/freelance-numbers/self-employed-quarterly-tax-calculator.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>$</text></svg>">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Freelance <span>Numbers</span></a>
+  <nav class="site"><a href="freelance-hourly-rate-calculator.html">Rate</a><a href="project-quote-calculator.html">Quote</a><a href="self-employed-quarterly-tax-calculator.html">Taxes</a><a href="freelance-rate-converter.html">Converter</a><a href="invoice-late-fee-calculator.html">Late fees</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Quarterly tax calculator for the self-employed</h1>
+<p class="lede">Estimate what to set aside for US self-employment tax and income tax, and what to pay each quarter.</p>
+<div class="card"><form class="calc" data-calc="tax">
+<div><label for="income">Expected gross income this year <small>$</small></label><input id="income" name="income" type="number" value="80000" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="expenses">Deductible business expenses <small>$</small></label><input id="expenses" name="expenses" type="number" value="10000" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="incomeRate">Federal income tax rate <small>%, your effective rate</small></label><input id="incomeRate" name="incomeRate" type="number" value="12" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="stateRate">State income tax rate <small>%, 0 if none</small></label><input id="stateRate" name="stateRate" type="number" value="5" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="ssCap">Social Security wage base <small>2026 limit, check ssa.gov</small></label><input id="ssCap" name="ssCap" type="number" value="184500" step="any" min="0" inputmode="decimal" ></div>
+</form>
+<div class="results" aria-live="polite"><div class="big-label">Estimated payment each quarter</div><div class="big" id="t-quarter">-</div><dl><dt>Net self-employment income</dt><dd id="t-net">-</dd><dt>Self-employment tax</dt><dd id="t-se">-</dd><dt>Federal income tax</dt><dd id="t-fed">-</dd><dt>State income tax</dt><dd id="t-state">-</dd><dt>Total for the year</dt><dd id="t-total">-</dd><dt>Share of net income</dt><dd id="t-pct">-</dd><dt>Set aside each month</dt><dd id="t-month">-</dd></dl></div>
+</div>
+<p class="disclaimer">This is a simplified estimate. It ignores the standard deduction, brackets, the QBI deduction, other income and credits. Use the effective federal rate you expect to pay. If you have W-2 wages too, the Social Security cap is shared with them. Confirm with a tax professional or IRS Form 1040-ES.</p>
+
+<h2>How self-employment tax works</h2>
+<p>Employees pay 7.65% for Social Security and Medicare, and their employer pays another 7.65%. When you're self-employed you pay both halves: <strong>15.3%</strong> on 92.35% of your net earnings. The 12.4% Social Security part stops at the yearly wage base, while the 2.9% Medicare part has no cap. Half of your self-employment tax is deductible when working out income tax, and this calculator applies that deduction.</p>
+<h2>Quarterly due dates</h2>
+<p>US estimated tax payments are normally due around <strong>April 15, June 15, September 15 and January 15</strong>. When a date falls on a weekend or holiday it moves to the next business day. Underpaying can trigger a penalty, so many freelancers move a fixed percentage of every payment into a separate tax savings account.</p>
+
+<h2>Frequently asked questions</h2><details><summary>How much should I set aside for taxes as a freelancer?</summary><p>A common rule of thumb is 25–35% of net profit. Use the calculator above with your own numbers for a closer figure.</p></details><details><summary>Do I have to pay quarterly taxes?</summary><p>In the US you generally need to make estimated payments if you expect to owe $1,000 or more when you file. Check the IRS rules for Form 1040-ES for your situation.</p></details><details><summary>What expenses can I deduct?</summary><p>Ordinary and necessary business costs, such as software, equipment, a qualifying home office, business travel and professional services. Keep receipts and a record of each expense.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I set aside for taxes as a freelancer?", "acceptedAnswer": {"@type": "Answer", "text": "A common rule of thumb is 25\u201335% of net profit. Use the calculator above with your own numbers for a closer figure."}}, {"@type": "Question", "name": "Do I have to pay quarterly taxes?", "acceptedAnswer": {"@type": "Answer", "text": "In the US you generally need to make estimated payments if you expect to owe $1,000 or more when you file. Check the IRS rules for Form 1040-ES for your situation."}}, {"@type": "Question", "name": "What expenses can I deduct?", "acceptedAnswer": {"@type": "Answer", "text": "Ordinary and necessary business costs, such as software, equipment, a qualifying home office, business travel and professional services. Keep receipts and a record of each expense."}}]}</script>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">All calculators</a><a href="about.html">About</a><a href="privacy.html">Privacy</a>
+  <p>&copy; 2026 Freelance Numbers. These calculators give estimates for planning, not tax, legal or financial advice.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Project Quote Calculator: Price a Fixed-Fee Project</title>
+<meta name="description" content="Price freelance projects: estimate hours, add a scope buffer, revision rounds, a rush fee and costs, and get your deposit amount.">
+<link rel="canonical" href="https://nagooyen0.github.io/freelance-numbers/project-quote-calculator.html">
+<meta property="og:title" content="Freelance Project Quote Calculator: Price a Fixed-Fee Project">
+<meta property="og:description" content="Price freelance projects: estimate hours, add a scope buffer, revision rounds, a rush fee and costs, and get your deposit amount.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nagooyen0.github.io/freelance-numbers/project-quote-calculator.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>$</text></svg>">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Freelance <span>Numbers</span></a>
+  <nav class="site"><a href="freelance-hourly-rate-calculator.html">Rate</a><a href="project-quote-calculator.html">Quote</a><a href="self-employed-quarterly-tax-calculator.html">Taxes</a><a href="freelance-rate-converter.html">Converter</a><a href="invoice-late-fee-calculator.html">Late fees</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Project quote calculator</h1>
+<p class="lede">Turn a time estimate into a fixed-price quote with a buffer for the surprises every project brings.</p>
+<div class="card"><form class="calc" data-calc="quote">
+<div><label for="hours">Estimated hours</label><input id="hours" name="hours" type="number" value="25" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="rate">Your hourly rate <small>$</small></label><input id="rate" name="rate" type="number" value="75" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="buffer">Scope buffer <small>%, for things you didn&#x27;t foresee</small></label><input id="buffer" name="buffer" type="number" value="20" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="revisions">Revision rounds included</label><input id="revisions" name="revisions" type="number" value="2" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="revisionHours">Hours per revision round</label><input id="revisionHours" name="revisionHours" type="number" value="2" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="costs">Pass-through costs <small>stock, fonts, hosting, $</small></label><input id="costs" name="costs" type="number" value="0" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="rush">Rush job?</label><select id="rush" name="rush"><option value="0">No</option><option value="1">Yes</option></select></div>
+<div><label for="rushPct">Rush fee <small>%</small></label><input id="rushPct" name="rushPct" type="number" value="25" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="deposit">Upfront deposit <small>%</small></label><input id="deposit" name="deposit" type="number" value="50" step="any" min="0" inputmode="decimal" ></div>
+</form>
+<div class="results" aria-live="polite"><div class="big-label">Quote this price</div><div class="big" id="q-total">-</div><dl><dt>Base labor</dt><dd id="q-base">-</dd><dt>Scope buffer</dt><dd id="q-buffer">-</dd><dt>Revisions</dt><dd id="q-rev">-</dd><dt>Costs</dt><dd id="q-costs">-</dd><dt>Rush fee</dt><dd id="q-rush">-</dd><dt>Deposit to collect upfront</dt><dd id="q-deposit">-</dd><dt>Effective hourly rate</dt><dd id="q-effective">-</dd></dl></div>
+</div>
+
+<h2>Why add a buffer?</h2>
+<p>Projects almost always take longer than estimated: feedback is slow, requirements change and files turn up late. A 15–25% buffer keeps you from working those extra hours for free. If you finish early, the buffer is your reward for estimating well.</p>
+<h2>Spell out revision rounds</h2>
+<p>Write the number of revision rounds into the quote and the contract. When a client asks for a fourth round on a three-round quote, you can point to the agreement and bill the extra time, which avoids an awkward conversation.</p>
+
+<h2>Frequently asked questions</h2><details><summary>How much deposit should a freelancer ask for?</summary><p>Between 25% and 50% upfront is common. New clients, short projects and work with costs you pay upfront usually justify 50%.</p></details><details><summary>How much is a typical rush fee?</summary><p>Usually 25–100% on top, depending on how much other work you have to move. Charge it whenever a deadline forces you to work evenings or weekends.</p></details><details><summary>Should I show the client my hourly breakdown?</summary><p>Usually not. Quote one project price and list what's included: deliverables, revision rounds and the timeline. A list of hours invites the client to haggle over each line.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much deposit should a freelancer ask for?", "acceptedAnswer": {"@type": "Answer", "text": "Between 25% and 50% upfront is common. New clients, short projects and work with costs you pay upfront usually justify 50%."}}, {"@type": "Question", "name": "How much is a typical rush fee?", "acceptedAnswer": {"@type": "Answer", "text": "Usually 25\u2013100% on top, depending on how much other work you have to move. Charge it whenever a deadline forces you to work evenings or weekends."}}, {"@type": "Question", "name": "Should I show the client my hourly breakdown?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Quote one project price and list what's included: deliverables, revision rounds and the timeline. A list of hours invites the client to haggle over each line."}}]}</script>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">All calculators</a><a href="about.html">About</a><a href="privacy.html">Privacy</a>
+  <p>&copy; 2026 Freelance Numbers. These calculators give estimates for planning, not tax, legal or financial advice.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

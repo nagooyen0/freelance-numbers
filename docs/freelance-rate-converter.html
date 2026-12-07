@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hourly to Salary Converter for Freelancers: Day Rate, Monthly &amp; Annual</title>
+<meta name="description" content="Convert a freelance hourly rate to a day rate, weekly, monthly and annual income, or the other way around.">
+<link rel="canonical" href="https://nagooyen0.github.io/freelance-numbers/freelance-rate-converter.html">
+<meta property="og:title" content="Hourly to Salary Converter for Freelancers: Day Rate, Monthly &amp; Annual">
+<meta property="og:description" content="Convert a freelance hourly rate to a day rate, weekly, monthly and annual income, or the other way around.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nagooyen0.github.io/freelance-numbers/freelance-rate-converter.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>$</text></svg>">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Freelance <span>Numbers</span></a>
+  <nav class="site"><a href="freelance-hourly-rate-calculator.html">Rate</a><a href="project-quote-calculator.html">Quote</a><a href="self-employed-quarterly-tax-calculator.html">Taxes</a><a href="freelance-rate-converter.html">Converter</a><a href="invoice-late-fee-calculator.html">Late fees</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Freelance rate converter</h1>
+<p class="lede">Convert any rate (hourly, daily, weekly, monthly or annual) into all the others.</p>
+<div class="card"><form class="calc" data-calc="convert">
+<div><label for="amount">Amount <small>$</small></label><input id="amount" name="amount" type="number" value="75" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="unit">Per</label><select id="unit" name="unit"><option value="hour">Hour</option><option value="day">Day</option><option value="week">Week</option><option value="month">Month</option><option value="year">Year</option></select></div>
+<div><label for="hoursPerDay">Billable hours / day</label><input id="hoursPerDay" name="hoursPerDay" type="number" value="6" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="daysPerWeek">Days / week</label><input id="daysPerWeek" name="daysPerWeek" type="number" value="5" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="weeks">Working weeks / year</label><input id="weeks" name="weeks" type="number" value="46" step="any" min="0" inputmode="decimal" ></div>
+</form>
+<div class="results" aria-live="polite"><div class="big-label">Hourly</div><div class="big" id="c-hour">-</div><dl><dt>Day rate</dt><dd id="c-day">-</dd><dt>Weekly</dt><dd id="c-week">-</dd><dt>Monthly</dt><dd id="c-month">-</dd><dt>Annual</dt><dd id="c-year">-</dd></dl></div>
+</div>
+
+<h2>Comparing a freelance rate to a salary</h2>
+<p>A freelance rate is not comparable to a salary. Employees get paid holidays, employer-paid taxes, benefits and paid downtime. A common rule is that a freelance hourly rate should be roughly <strong>salary ÷ 1,000</strong> to match the same job as an employee. For an accurate figure, use the <a href="freelance-hourly-rate-calculator.html">hourly rate calculator</a>.</p>
+
+<h2>Frequently asked questions</h2><details><summary>How do I convert an hourly rate to a day rate?</summary><p>Multiply the hourly rate by the hours you bill in a day. Many freelancers use 6–8. For example, $75/hour × 7 hours = $525 per day.</p></details><details><summary>Is $50 an hour good for a freelancer?</summary><p>At about 1,200 billable hours a year, $50/hour comes to about $60,000 in revenue before taxes and expenses. Whether that's good depends on your costs and your market.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert an hourly rate to a day rate?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the hourly rate by the hours you bill in a day. Many freelancers use 6\u20138. For example, $75/hour \u00d7 7 hours = $525 per day."}}, {"@type": "Question", "name": "Is $50 an hour good for a freelancer?", "acceptedAnswer": {"@type": "Answer", "text": "At about 1,200 billable hours a year, $50/hour comes to about $60,000 in revenue before taxes and expenses. Whether that's good depends on your costs and your market."}}]}</script>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">All calculators</a><a href="about.html">About</a><a href="privacy.html">Privacy</a>
+  <p>&copy; 2026 Freelance Numbers. These calculators give estimates for planning, not tax, legal or financial advice.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

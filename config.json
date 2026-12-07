@@ -1,0 +1,18 @@
+{
+  "site_name": "Freelance Numbers",
+  "site_url": "https://nagooyen0.github.io/freelance-numbers",
+  "contact_email": "",
+
+  "product": {
+    "name": "Freelancer Finance Toolkit",
+    "price": "$19",
+    "url": "",
+    "pitch": "One spreadsheet for invoices, income, expenses, quarterly tax set-asides and your rate. It works in Excel and Google Sheets."
+  },
+
+  "adsense_client": "",
+
+  "affiliates": [
+    { "name": "", "url": "", "blurb": "" }
+  ]
+}

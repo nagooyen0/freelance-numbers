@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Late Fee Calculator: Interest on Overdue Invoices</title>
+<meta name="description" content="Calculate late fees and interest on an overdue freelance invoice from the amount, due date and monthly rate.">
+<link rel="canonical" href="https://nagooyen0.github.io/freelance-numbers/invoice-late-fee-calculator.html">
+<meta property="og:title" content="Invoice Late Fee Calculator: Interest on Overdue Invoices">
+<meta property="og:description" content="Calculate late fees and interest on an overdue freelance invoice from the amount, due date and monthly rate.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nagooyen0.github.io/freelance-numbers/invoice-late-fee-calculator.html">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>$</text></svg>">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Freelance <span>Numbers</span></a>
+  <nav class="site"><a href="freelance-hourly-rate-calculator.html">Rate</a><a href="project-quote-calculator.html">Quote</a><a href="self-employed-quarterly-tax-calculator.html">Taxes</a><a href="freelance-rate-converter.html">Converter</a><a href="invoice-late-fee-calculator.html">Late fees</a></nav>
+</div></header>
+<main><div class="wrap">
+<h1>Invoice late fee calculator</h1>
+<p class="lede">Work out what an overdue invoice owes you in late fees and the total to request.</p>
+<div class="card"><form class="calc" data-calc="late">
+<div><label for="amount">Invoice amount <small>$</small></label><input id="amount" name="amount" type="number" value="2000" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="due">Due date</label><input id="due" name="due" type="date" value="" step="any" min="0" inputmode="decimal" data-days-ago="45"></div>
+<div><label for="paid">Paid date <small>blank = today</small></label><input id="paid" name="paid" type="date" value="" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="monthlyPct">Monthly interest <small>%</small></label><input id="monthlyPct" name="monthlyPct" type="number" value="1.5" step="any" min="0" inputmode="decimal" ></div>
+<div><label for="flat">Flat late fee <small>$</small></label><input id="flat" name="flat" type="number" value="0" step="any" min="0" inputmode="decimal" ></div>
+</form>
+<div class="results" aria-live="polite"><div class="big-label">Total now due</div><div class="big" id="l-total">-</div><dl><dt>Days overdue</dt><dd id="l-days">-</dd><dt>Interest</dt><dd id="l-interest">-</dd><dt>Flat fee</dt><dd id="l-flat">-</dd><dt>Total late fees</dt><dd id="l-fee">-</dd></dl></div>
+</div>
+<p class="disclaimer">You can usually charge late fees only if your contract or invoice terms stated them beforehand. Limits vary by state and country, so check your local laws.</p>
+
+<h2>Put late-fee terms on every invoice</h2>
+<p>A short line such as <em>"Payment due within 30 days. Overdue balances accrue 1.5% interest per month"</em> sets the terms in advance. Many freelancers find just stating it gets them paid faster.</p>
+<h2>Example reminder to a client</h2>
+<p><em>"Hi [name], a quick reminder that invoice #[number] for $[amount] was due on [date]. Under our agreed terms, late fees of $[fee] now apply, bringing the total to $[total]. Please let me know if anything is holding up payment."</em></p>
+
+<h2>Frequently asked questions</h2><details><summary>What is a typical late fee on an invoice?</summary><p>1–1.5% interest per month, a flat fee of $25–50, or both. Use whatever your contract states.</p></details><details><summary>Can I charge a late fee if it wasn&#x27;t in the contract?</summary><p>Generally it's hard to enforce a fee the client never agreed to. Add the terms to future contracts and invoices.</p></details><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a typical late fee on an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "1\u20131.5% interest per month, a flat fee of $25\u201350, or both. Use whatever your contract states."}}, {"@type": "Question", "name": "Can I charge a late fee if it wasn't in the contract?", "acceptedAnswer": {"@type": "Answer", "text": "Generally it's hard to enforce a fee the client never agreed to. Add the terms to future contracts and invoices."}}]}</script>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <a href="index.html">All calculators</a><a href="about.html">About</a><a href="privacy.html">Privacy</a>
+  <p>&copy; 2026 Freelance Numbers. These calculators give estimates for planning, not tax, legal or financial advice.</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
