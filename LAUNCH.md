@@ -23,16 +23,14 @@ freelance-numbers/
 4. Paste in the listing copy below, set the price to **$19** (or "$19+" pay-what-you-want), and publish.
 5. Copy the product URL into `config.json` → `product.url`.
 
-### 2. Put the site online (30 min)
-1. Create a free account at **Cloudflare** (Workers & Pages → Pages → "Upload assets").
-2. Project name `freelance-numbers` (or any free name). The site will live at `https://<name>.pages.dev`.
-3. Put that URL in `config.json` → `site_url`. Run `python3 build.py`, then upload the `docs/` folder.
-4. After any later change: edit `config.json`, run `python3 build.py`, and re-upload `docs/`.
+### 2. Put the site online: DONE
+Live at **https://nagooyen0.github.io/freelance-numbers/**, published by GitHub Pages from the `docs/` folder of the public repo `nagooyen0/freelance-numbers`. The `product/` folder is never uploaded.
 
-> Alternative: GitHub Pages also works for free.
+To update the site: edit `config.json`, then run
+`python3 build.py && git add -A && git commit -m "update" && git push`. It goes live in about a minute.
 
 ### 3. Get indexed by Google (15 min)
-1. Go to **Google Search Console** → add your site → verify it (Cloudflare Pages: use the HTML-file method and drop the file into `docs/`).
+1. Go to **Google Search Console** → add your site → verify it (choose the HTML-file method, drop the file into `docs/`, then push).
 2. Submit `https://<your-site>/sitemap.xml`.
 
 ---
